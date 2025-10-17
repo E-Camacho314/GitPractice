@@ -251,6 +251,7 @@ int main()
     AST* tree_S = NULL;
     tree_S = parser.parseS();
     PrintTree(tree_S);
+    cout << "Done";
 
     return 0;
 }
