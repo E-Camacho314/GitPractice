@@ -185,7 +185,7 @@ AST* Parser::parseEP()
 
 
 
-/*//--------------------------------------------------------------
+//--------------------------------------------------------------
 // T → (E) | num
 //--------------------------------------------------------------
 AST* Parser::parseT() 
@@ -213,7 +213,7 @@ AST* Parser::parseT()
     else
         return NULL;
 }
-*/
+
 
 //--------------------------------------------------------------
 // PrintTree
@@ -242,7 +242,7 @@ void PrintTree(AST* tree, int level = 0)
 int main() 
 {
     string input;
-    /*cout << "Enter input string: ";
+    cout << "Enter input string: ";
     getline(cin, input);
 
     Lexer lexer(input);
@@ -250,7 +250,7 @@ int main()
 
     AST* tree_S = NULL;
     tree_S = parser.parseS();
-    PrintTree(tree_S);*/
+    PrintTree(tree_S);
 
     return 0;
 }
