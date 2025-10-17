@@ -252,6 +252,7 @@ int main()
     tree_S = parser.parseS();
     PrintTree(tree_S);
     cout << "Done";
+    cout << "Completed TREEEEEEEEEEEE" << endl;
 
     return 0;
 }
